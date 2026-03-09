@@ -1,4 +1,4 @@
-\# Galeria – Spring Boot + React Frontend
+\# Gallery – Spring Boot + React Frontend
 
 
 
